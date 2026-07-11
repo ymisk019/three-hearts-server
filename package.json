@@ -1,0 +1,15 @@
+{
+  "name": "three-hearts-online-server",
+  "version": "1.0.0",
+  "description": "Matchmaking, wager, and leaderboard server for Three Hearts' online 1v1 mode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
